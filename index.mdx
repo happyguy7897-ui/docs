@@ -1,97 +1,235 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
+title: "Soulz Studio"
+description: "Official Soulz Studio website featuring our products, leadership team, links, and open positions."
 ---
 
-## Setting up
+<style>{`
+.soulz-page {
+  background: #050505;
+  color: #f5f1ff;
+  border: 1px solid #341052;
+  border-radius: 16px;
+  padding: 2rem;
+}
 
-Get your documentation site up and running in minutes.
+.soulz-hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
 
-<Card
-  title="Start here"
-  icon="rocket"
-  href="/quickstart"
-  horizontal
->
-  Follow our three step quickstart guide.
-</Card>
+.soulz-hero h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.6rem;
+  color: #c084fc;
+}
 
-## Make it yours
+.soulz-hero p {
+  color: #d6bcfa;
+  max-width: 700px;
+  margin: 0 auto;
+}
 
-Design a docs site that looks great and empowers your users.
+.soulz-section {
+  margin-top: 2.5rem;
+}
 
-<Columns cols={2}>
-  <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
-  >
-    Edit your docs locally and preview them in real time.
-  </Card>
-  <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
-  </Card>
+.soulz-section h2 {
+  color: #c084fc;
+  margin-bottom: 1rem;
+}
+
+.soulz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.exec-card {
+  background: #12071d;
+  border: 1px solid #4c1d73;
+  border-radius: 14px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.exec-card img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 999px;
+  margin: 0 auto 0.75rem;
+  border: 3px solid #9333ea;
+}
+
+.exec-card h3 {
+  margin: 0;
+  color: #f3e8ff;
+}
+
+.exec-card p {
+  margin: 0.35rem 0 0;
+  color: #c4b5fd;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 280px));
+  justify-content: center;
+  gap: 1rem;
+}
+
+.product-card {
+  aspect-ratio: 1 / 1;
+  background: #0f031a;
+  border: 1px solid #6b21a8;
+  border-radius: 16px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.product-card h3 {
+  color: #e9d5ff;
+  margin-bottom: 0.6rem;
+}
+
+.product-card p {
+  color: #c4b5fd;
+  font-size: 0.95rem;
+}
+
+.jobs-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.job-item {
+  background: #12071d;
+  border: 1px solid #4c1d73;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.apply-btn {
+  display: inline-block;
+  background: #7e22ce;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.apply-btn:hover {
+  background: #9333ea;
+}
+
+.soulz-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #341052;
+  color: #d8b4fe;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .soulz-page {
+    padding: 1.2rem;
+  }
+
+  .job-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+`}</style>
+
+<div className="soulz-page">
+  <div className="soulz-hero">
+    <h1>Soulz Studio</h1>
+    <p>
+      We create quality Roblox tools and systems with a modern approach. Explore our products,
+      meet our leadership, and apply for open roles.
+    </p>
+  </div>
+
+  <div className="soulz-section">
+    <h2>Navigation Links</h2>
     <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
-  </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
-  </Card>
-</Columns>
+      title="Play Soulz Tech on Roblox"
+      icon="gamepad-modern"
+      href="https://www.roblox.com/games/111025648121602/Soulz-Tech"
+      horizontal
+    >
+      Jump into our Roblox experience and see Soulz Studio in action.
+    </Card>
+  </div>
 
-## Create beautiful pages
+  <div className="soulz-section">
+    <h2>Executives</h2>
+    <div className="soulz-grid">
+      <div className="exec-card">
+        <img src="https://unavatar.io/roblox/mahinspeed1000" alt="mahinspeed1000" />
+        <h3>mahinspeed1000</h3>
+        <p>Managing Partner</p>
+      </div>
+      <div className="exec-card">
+        <img src="https://unavatar.io/roblox/markiemark3029" alt="markiemark3029" />
+        <h3>markiemark3029</h3>
+        <p>Founding Partner</p>
+      </div>
+      <div className="exec-card">
+        <img src="https://unavatar.io/roblox/Bentch13c" alt="Bentch13c" />
+        <h3>Bentch13c</h3>
+        <p>Chief Financial Officer</p>
+      </div>
+    </div>
+  </div>
 
-Everything you need to create world-class documentation.
+  <div className="soulz-section">
+    <h2>Products</h2>
+    <div className="product-grid">
+      <div className="product-card">
+        <h3>Custom Chat System</h3>
+        <p>Are you tired of Roblox age group chat? We sell the fix for 200 Robux.</p>
+      </div>
+      <div className="product-card">
+        <h3>Soulz Blacklist</h3>
+        <p>Do you want a professinal blacklisting system? well we sell the best one for 40 robux</p>
+      </div>
+    </div>
+  </div>
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
+  <div className="soulz-section">
+    <h2>Open Positions</h2>
+    <div className="jobs-list">
+      <div className="job-item">
+        <span>Chief Technology Officer</span>
+        <a className="apply-btn" href="https://dsc.gg/soulzstudios">Apply</a>
+      </div>
+      <div className="job-item">
+        <span>Lead Developer</span>
+        <a className="apply-btn" href="https://dsc.gg/soulzstudios">Apply</a>
+      </div>
+      <div className="job-item">
+        <span>Senior Developer</span>
+        <a className="apply-btn" href="https://dsc.gg/soulzstudios">Apply</a>
+      </div>
+      <div className="job-item">
+        <span>Chief Operations Officer</span>
+        <a className="apply-btn" href="https://dsc.gg/soulzstudios">Apply</a>
+      </div>
+    </div>
+  </div>
 
-## Need inspiration?
-
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+  <div className="soulz-footer">
+    Copyright © 2026 Soulz Studio. Licensed under the Apache License, Version 2.0.
+    You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0.
+  </div>
+</div>
